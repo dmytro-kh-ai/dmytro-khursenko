@@ -25,6 +25,10 @@ From idea to production: web apps, automation pipelines, mobile apps.
 | [SonicFlow](https://github.com/dmytro-kh-ai/Sonicflow-app) | iOS meditation app · US market | Swift |
 | [CRM System](https://github.com/dmytro-kh-ai/crm-system) | Client management system | JS · Supabase |
 
-## 📫 Contact
+##  Contacts
+mcc.spm.media@gmail.com
+https://wa.me/491732956959
+https://t.me/marketologd2024
+
  Leipzig, Germany  
  Open to AI Developer positions
